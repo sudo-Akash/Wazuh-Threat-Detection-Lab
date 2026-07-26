@@ -1,5 +1,5 @@
 # Security Information and Event Management (SIEM) Lab Project
-**Course:** Bachelor of Computer Applications - Cybersecurity (Year 2)
+**Course:** Bachelor of Computer Applications - Cybersecurity
 
 ## Project Overview
 This repository contains the architecture, configuration, and operational documentation for a comprehensive, custom-built SIEM environment. The deployment utilizes Wazuh to ingest, parse, and alert on telemetry from both Windows and Linux endpoints.
